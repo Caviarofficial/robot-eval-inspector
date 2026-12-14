@@ -2,7 +2,7 @@
 
 Audit robot evaluation runs and generate offline reports with matched comparisons. The expected-run manifest drives the audit, so missing trials, repeated records, ambiguous retries, and runtime failures remain visible before scoring.
 
-[![Full demo report showing run coverage, grouped metrics, matched comparisons, and episodes needing review](docs/report.png)](docs/report.png)
+[![Full demo report showing run coverage, grouped metrics, matched comparisons, and episodes needing review](docs/full-demo-report.png)](docs/full-demo-report.png)
 
 ## Try it
 
