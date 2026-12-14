@@ -38,4 +38,8 @@ uv run robot-eval-inspector report --manifest out/normalized/manifest.json \
 
 The adapter preserves source IDs, split, base task, variant, seed and initial-state identity. Use `--catalogue` with a reviewed JSON map from case ID to fine-grained perturbation label; absent labels remain `unknown`. Verification evidence does not score a policy. Add separately verified terminal outcome records in the [exchange format](docs/episode-format.md) before interpreting success or matched differences, and provide the complete protocol required for comparisons.
 
+## Independent LIBERO-Pro2.0 reproduction
+
+The [issue #3 evidence](docs/libero-issue-3/README.md) contains the pinned setup, a replay command, and four checked traces for the soup baseline. Both JIT-off replays succeeded. Both JIT-on replays exhausted the recorded actions without success.
+
 The [MuJoCo Reach Robustness Demo](https://github.com/Caviarofficial/mujoco-reach-robustness) produces compatible manifest and episode files directly. To rerun the test suite, use `uv run python -m unittest discover -s tests -v`.

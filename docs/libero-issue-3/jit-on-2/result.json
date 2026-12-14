@@ -1,0 +1,46 @@
+{
+  "revision": "210fdf054333e22472406218d53c76bde7edf64a",
+  "dataset_sha256": "db80c49e2b2fb1be36468796e7a218ff57e269a29d806daca767162bc7bbcde4",
+  "dataset": "libero_10/task_0/BASE/data/demo_1",
+  "dataset_manifest_sha256": "71a6e4e25a2a4a162844d77136e7bff8e6f69c839d2d8194620c4afeabde2bba",
+  "runtime_manifest_sha256": "1d65c854cb82f56c889caaa3f7fed5ef5372d47f9382793d1e02002e56aa5cf1",
+  "dataset_bddl_sha256": "8eec97d65c1429d4cc36049ae5634f87f7282293e5a594d90eee8e9b39776b56",
+  "runtime_bddl_sha256": "8eec97d65c1429d4cc36049ae5634f87f7282293e5a594d90eee8e9b39776b56",
+  "seed": 500002,
+  "init_state_id": 2,
+  "settling_steps": 10,
+  "camera_resolution": [
+    128,
+    128
+  ],
+  "versions": {
+    "mujoco": "3.2.3",
+    "robosuite": "1.4.0",
+    "numpy": "1.22.4",
+    "numba": "0.58.1",
+    "torch": "1.11.0+cpu",
+    "h5py": "3.11.0"
+  },
+  "python": "3.8.10",
+  "numba_disable_jit": "0",
+  "recorded_outcome": {
+    "source": "local_libero_check_success",
+    "success": true,
+    "terminated": true,
+    "truncated": false,
+    "step_count": 460
+  },
+  "actions_available": 460,
+  "actions_consumed": 460,
+  "replay_outcome": {
+    "step": 460,
+    "success": false,
+    "terminated": false,
+    "truncated": false,
+    "reward": 0.0,
+    "eef_error_pre_m": 0.199431911110878,
+    "eef_error_post_m": 0.19870860874652863
+  },
+  "initial_state_fingerprint": "fda5a0af2005512a28af192c10c847b8b497031c831d354ae37fdf3c069b02ae",
+  "perturbation_fingerprint": "1a498a2b851cd5bb0d0c011843ccf0ef98389a98a14d91383a308accf6b79217"
+}
