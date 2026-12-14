@@ -1,0 +1,3 @@
+Synthetic fixture
+Run baseline-1
+Outcome success

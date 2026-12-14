@@ -1,0 +1,3 @@
+Synthetic fixture
+Run candidate-6
+Outcome success

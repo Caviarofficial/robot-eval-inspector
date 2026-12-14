@@ -1,0 +1,13 @@
+[project]
+name = "robot-eval-inspector"
+version = "0.1.0"
+description = "Offline audit and matched comparison of robot evaluation episodes"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+robot-eval-inspector = "robot_eval_inspector.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

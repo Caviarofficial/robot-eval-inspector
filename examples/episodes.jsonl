@@ -1,0 +1,12 @@
+{"run_id": "baseline-1", "attempt_id": "1", "status": "completed", "success": true, "steps": 50, "terminated": false, "truncated": true, "log_path": "logs/baseline-1.txt"}
+{"run_id": "candidate-1", "attempt_id": "1", "status": "completed", "success": true, "steps": 50, "terminated": false, "truncated": true, "log_path": "logs/candidate-1.txt"}
+{"run_id": "baseline-2", "attempt_id": "1", "status": "completed", "success": true, "steps": 50, "terminated": false, "truncated": true, "log_path": "logs/baseline-2.txt"}
+{"run_id": "candidate-2", "attempt_id": "1", "status": "completed", "success": false, "steps": 50, "terminated": false, "truncated": true, "log_path": "logs/candidate-2.txt", "failure_reason": "Target missed at the final step"}
+{"run_id": "baseline-3", "attempt_id": "1", "status": "completed", "success": false, "steps": 50, "terminated": false, "truncated": true, "log_path": "logs/baseline-3.txt", "failure_reason": "Target missed at the final step"}
+{"run_id": "candidate-3", "attempt_id": "1", "status": "completed", "success": true, "steps": 50, "terminated": false, "truncated": true, "log_path": "logs/candidate-3.txt"}
+{"run_id": "baseline-4", "attempt_id": "1", "status": "completed", "success": false, "steps": 50, "terminated": false, "truncated": true, "log_path": "logs/baseline-4.txt", "failure_reason": "Target missed at the final step"}
+{"run_id": "candidate-4", "attempt_id": "1", "status": "completed", "success": false, "steps": 50, "terminated": false, "truncated": true, "log_path": "logs/candidate-4.txt", "failure_reason": "Target missed at the final step"}
+{"run_id": "baseline-5", "attempt_id": "1", "status": "completed", "success": true, "steps": 50, "terminated": false, "truncated": true, "log_path": "logs/baseline-5.txt"}
+{"run_id": "baseline-6", "attempt_id": "1", "status": "error", "success": null, "steps": 12, "terminated": false, "truncated": false, "log_path": "logs/baseline-6.txt", "failure_reason": "Synthetic interrupted worker"}
+{"run_id": "candidate-6", "attempt_id": "1", "status": "completed", "success": true, "steps": 50, "terminated": false, "truncated": true, "log_path": "logs/candidate-6.txt"}
+{"run_id": "candidate-2", "attempt_id": "1", "status": "completed", "success": false, "steps": 50, "terminated": false, "truncated": true, "log_path": "logs/candidate-2.txt", "failure_reason": "Target missed at the final step"}

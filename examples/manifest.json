@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "run_id": "baseline-1",
+      "benchmark": "SyntheticReach",
+      "task_id": "reach-near",
+      "condition_id": "clean",
+      "cohort": "baseline",
+      "pair_id": "scene-1",
+      "seed": 1,
+      "init_state_id": "initial-1",
+      "max_steps": 50,
+      "protocol": {
+        "benchmark_version": "1",
+        "simulator_version": "fixture-v1",
+        "strategy_version": "baseline",
+        "observation_schema": "xyz-v1",
+        "action_schema": "xyz-v1",
+        "scoring_rule": "final-success-v1",
+        "base_scene_hash": "scene-1",
+        "scene_hash": "scene-1"
+      }
+    },
+    {
+      "run_id": "candidate-1",
+      "benchmark": "SyntheticReach",
+      "task_id": "reach-near",
+      "condition_id": "clean",
+      "cohort": "candidate",
+      "pair_id": "scene-1",
+      "seed": 1,
+      "init_state_id": "initial-1",
+      "max_steps": 50,
+      "protocol": {
+        "benchmark_version": "1",
+        "simulator_version": "fixture-v1",
+        "strategy_version": "candidate",
+        "observation_schema": "xyz-v1",
+        "action_schema": "xyz-v1",
+        "scoring_rule": "final-success-v1",
+        "base_scene_hash": "scene-1",
+        "scene_hash": "scene-1"
+      }
+    },
+    {
+      "run_id": "baseline-2",
+      "benchmark": "SyntheticReach",
+      "task_id": "reach-near",
+      "condition_id": "clean",
+      "cohort": "baseline",
+      "pair_id": "scene-2",
+      "seed": 2,
+      "init_state_id": "initial-2",
+      "max_steps": 50,
+      "protocol": {
+        "benchmark_version": "1",
+        "simulator_version": "fixture-v1",
+        "strategy_version": "baseline",
+        "observation_schema": "xyz-v1",
+        "action_schema": "xyz-v1",
+        "scoring_rule": "final-success-v1",
+        "base_scene_hash": "scene-2",
+        "scene_hash": "scene-2"
+      }
+    },
+    {
+      "run_id": "candidate-2",
+      "benchmark": "SyntheticReach",
+      "task_id": "reach-near",
+      "condition_id": "clean",
+      "cohort": "candidate",
+      "pair_id": "scene-2",
+      "seed": 2,
+      "init_state_id": "initial-2",
+      "max_steps": 50,
+      "protocol": {
+        "benchmark_version": "1",
+        "simulator_version": "fixture-v1",
+        "strategy_version": "candidate",
+        "observation_schema": "xyz-v1",
+        "action_schema": "xyz-v1",
+        "scoring_rule": "final-success-v1",
+        "base_scene_hash": "scene-2",
+        "scene_hash": "scene-2"
+      }
+    },
+    {
+      "run_id": "baseline-3",
+      "benchmark": "SyntheticReach",
+      "task_id": "reach-near",
+      "condition_id": "clean",
+      "cohort": "baseline",
+      "pair_id": "scene-3",
+      "seed": 3,
+      "init_state_id": "initial-3",
+      "max_steps": 50,
+      "protocol": {
+        "benchmark_version": "1",
+        "simulator_version": "fixture-v1",
+        "strategy_version": "baseline",
+        "observation_schema": "xyz-v1",
+        "action_schema": "xyz-v1",
+        "scoring_rule": "final-success-v1",
+        "base_scene_hash": "scene-3",
+        "scene_hash": "scene-3"
+      }
+    },
+    {
+      "run_id": "candidate-3",
+      "benchmark": "SyntheticReach",
+      "task_id": "reach-near",
+      "condition_id": "clean",
+      "cohort": "candidate",
+      "pair_id": "scene-3",
+      "seed": 3,
+      "init_state_id": "initial-3",
+      "max_steps": 50,
+      "protocol": {
+        "benchmark_version": "1",
+        "simulator_version": "fixture-v1",
+        "strategy_version": "candidate",
+        "observation_schema": "xyz-v1",
+        "action_schema": "xyz-v1",
+        "scoring_rule": "final-success-v1",
+        "base_scene_hash": "scene-3",
+        "scene_hash": "scene-3"
+      }
+    },
+    {
+      "run_id": "baseline-4",
+      "benchmark": "SyntheticReach",
+      "task_id": "reach-far",
+      "condition_id": "clean",
+      "cohort": "baseline",
+      "pair_id": "scene-4",
+      "seed": 4,
+      "init_state_id": "initial-4",
+      "max_steps": 50,
+      "protocol": {
+        "benchmark_version": "1",
+        "simulator_version": "fixture-v1",
+        "strategy_version": "baseline",
+        "observation_schema": "xyz-v1",
+        "action_schema": "xyz-v1",
+        "scoring_rule": "final-success-v1",
+        "base_scene_hash": "scene-4",
+        "scene_hash": "scene-4"
+      }
+    },
+    {
+      "run_id": "candidate-4",
+      "benchmark": "SyntheticReach",
+      "task_id": "reach-far",
+      "condition_id": "clean",
+      "cohort": "candidate",
+      "pair_id": "scene-4",
+      "seed": 4,
+      "init_state_id": "initial-4",
+      "max_steps": 50,
+      "protocol": {
+        "benchmark_version": "1",
+        "simulator_version": "fixture-v1",
+        "strategy_version": "candidate",
+        "observation_schema": "xyz-v1",
+        "action_schema": "xyz-v1",
+        "scoring_rule": "final-success-v1",
+        "base_scene_hash": "scene-4",
+        "scene_hash": "scene-4"
+      }
+    },
+    {
+      "run_id": "baseline-5",
+      "benchmark": "SyntheticReach",
+      "task_id": "reach-far",
+      "condition_id": "clean",
+      "cohort": "baseline",
+      "pair_id": "scene-5",
+      "seed": 5,
+      "init_state_id": "initial-5",
+      "max_steps": 50,
+      "protocol": {
+        "benchmark_version": "1",
+        "simulator_version": "fixture-v1",
+        "strategy_version": "baseline",
+        "observation_schema": "xyz-v1",
+        "action_schema": "xyz-v1",
+        "scoring_rule": "final-success-v1",
+        "base_scene_hash": "scene-5",
+        "scene_hash": "scene-5"
+      }
+    },
+    {
+      "run_id": "candidate-5",
+      "benchmark": "SyntheticReach",
+      "task_id": "reach-far",
+      "condition_id": "clean",
+      "cohort": "candidate",
+      "pair_id": "scene-5",
+      "seed": 5,
+      "init_state_id": "initial-5",
+      "max_steps": 50,
+      "protocol": {
+        "benchmark_version": "1",
+        "simulator_version": "fixture-v1",
+        "strategy_version": "candidate",
+        "observation_schema": "xyz-v1",
+        "action_schema": "xyz-v1",
+        "scoring_rule": "final-success-v1",
+        "base_scene_hash": "scene-5",
+        "scene_hash": "scene-5"
+      }
+    },
+    {
+      "run_id": "baseline-6",
+      "benchmark": "SyntheticReach",
+      "task_id": "reach-far",
+      "condition_id": "clean",
+      "cohort": "baseline",
+      "pair_id": "scene-6",
+      "seed": 6,
+      "init_state_id": "initial-6",
+      "max_steps": 50,
+      "protocol": {
+        "benchmark_version": "1",
+        "simulator_version": "fixture-v1",
+        "strategy_version": "baseline",
+        "observation_schema": "xyz-v1",
+        "action_schema": "xyz-v1",
+        "scoring_rule": "final-success-v1",
+        "base_scene_hash": "scene-6",
+        "scene_hash": "scene-6"
+      }
+    },
+    {
+      "run_id": "candidate-6",
+      "benchmark": "SyntheticReach",
+      "task_id": "reach-far",
+      "condition_id": "clean",
+      "cohort": "candidate",
+      "pair_id": "scene-6",
+      "seed": 6,
+      "init_state_id": "initial-6",
+      "max_steps": 50,
+      "protocol": {
+        "benchmark_version": "1",
+        "simulator_version": "fixture-v1",
+        "strategy_version": "candidate",
+        "observation_schema": "xyz-v1",
+        "action_schema": "xyz-v1",
+        "scoring_rule": "final-success-v1",
+        "base_scene_hash": "scene-6",
+        "scene_hash": "scene-6"
+      }
+    }
+  ]
+}
